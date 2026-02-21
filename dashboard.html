@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <title>SkillVerse Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <h2>SkillVerse</h2>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="dashboard">
+
+  <div class="card">
+    <h3>XP Progress</h3>
+    <div class="progress-bar">
+      <div class="progress" id="xpBar"></div>
+    </div>
+    <p id="xpText">XP: 0</p>
+  </div>
+
+  <div class="card">
+    <h3>Level</h3>
+    <h1 id="level">1</h1>
+  </div>
+
+  <div class="card">
+    <h3>Quick Actions</h3>
+    <button onclick="location.href='career.html'">AI Career Analysis</button>
+    <button onclick="location.href='learning.html'">Start Learning</button>
+    <button onclick="location.href='leaderboard.html'">Leaderboard</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
